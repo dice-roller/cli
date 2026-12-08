@@ -40,7 +40,7 @@
     "node": "^22.13.0 || >=23.5.0"
   },
   "dependencies": {
-    "@dice-roller/rpg-dice-roller": "6.0.0-beta.7",
+    "@dice-roller/rpg-dice-roller": "6.0.0-beta.13",
     "@dice-roller/terminal-presenter": "^1.0.0-beta.0",
     "boxen": "^9.0.0",
     "chalk": "^6.0.1",

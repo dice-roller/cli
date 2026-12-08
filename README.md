@@ -76,7 +76,7 @@ roller '4d6'
 roller '2d10' '7d%' '5dF'
 
 # Use single quotes around notation with spaces or shell characters like !
-roller '4d6 # roll description'
+roller '4d6 // roll description'
 roller '4d6d1!>=3'
 
 # Use the Mersenne engine with a reproducible seed
